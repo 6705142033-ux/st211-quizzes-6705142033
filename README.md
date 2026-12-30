@@ -6,7 +6,7 @@ The project is divided into separate folders based on lab and quiz numbers, allo
 
 ## Author Information
 
-- **Name:** Zaw Ye Yint Htoo
+- **Name:** Khin Sandar Htun
 - **Student ID:** 6705142033
 
 ## Repository Structure
